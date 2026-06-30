@@ -1,8 +1,6 @@
-# 5. Usage
 
----
 
-## 5.1 User Registration
+## 1 User Registration
 
 ### Flow:
 - The user selects the Register option from the home page.  
@@ -30,7 +28,7 @@
 
 ---
 
-## 5.2 User Login
+## 2 User Login
 
 ### Flow:
 - User enters email and password.  
@@ -54,7 +52,7 @@
 
 ---
 
-## 5.3 Request a Ride
+## 3 Request a Ride
 
 ### Flow:
 - Passenger selects “Request Ride”.  
@@ -78,7 +76,7 @@
 
 ---
 
-## 5.4 Passenger Queue System
+## 4 Passenger Queue System
 
 ### Flow:
 - If no vehicle is available, user joins queue.  
@@ -100,7 +98,7 @@
 
 ---
 
-## 5.5 Join Shared Ride
+## 5 Join Shared Ride
 
 ### Flow:
 - Passenger views available shared rides.  
@@ -123,7 +121,7 @@
 
 ---
 
-## 5.6 Update Vehicle Status
+## 6 Update Vehicle Status
 
 ### Flow:
 - Driver selects vehicle.  
@@ -146,7 +144,7 @@
 
 ---
 
-## 5.7 Submit Complaint
+## 7 Submit Complaint
 
 ### Flow:
 - Passenger opens complaint form.  
@@ -169,7 +167,7 @@
 
 ---
 
-## 5.8 Report Emergency
+## 8 Report Emergency
 
 ### Flow:
 - User presses Emergency button.  
@@ -192,7 +190,7 @@
 
 ---
 
-## 5.9 View Trip History
+## 9 View Trip History
 
 ### Flow:
 - User opens Trip History page.  
@@ -213,7 +211,7 @@
 
 ---
 
-## 5.10 Manage Vehicles & Drivers (Admin)
+## 10 Manage Vehicles & Drivers (Admin)
 
 ### Flow:
 - Admin accesses dashboard.  
