@@ -22,7 +22,7 @@ This wiki contains the project documentation for **TransitHub_JU**.
 |------|------|
 | 362 | Nazmus Sakib |
 | 384 | Anika Tasnim |
-| 385 | Anika Akter |
+| 385 | Anika Aktar |
 | 395 | Nourin Mahmudha Dina |
 | 399 | Busrana Alme |
 | 2133 | Sayma Tasnim Mitu |
