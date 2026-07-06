@@ -26,7 +26,6 @@ This page lists the required visual and audio assets for the TransitHub_JU proje
 | Icon | Feedback | Represent the feedback section |
 | Icon | Complaint | Represent the complaint section |
 | Icon | Emergency | Represent emergency support |
-| Icon | Lost & Found | Represent lost-and-found support |
 | Sound | New Ride Notification | Alert driver about a new ride request |
 | Sound | Ride Accepted | Notify passenger that the ride is accepted |
 | Sound | Ride Cancelled | Notify users when a ride is cancelled |
