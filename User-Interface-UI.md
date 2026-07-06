@@ -15,6 +15,8 @@ The **Join Queue** page allows users to enter a waiting queue when no immediate 
 <img width="892" height="805" alt="visily-rideflow-queue-status-dashboard" src="https://github.com/user-attachments/assets/a611b1dd-8aa4-4ae4-93e1-07183dde6e4a" />
 
 # View Fare
+
+The **View Fare** feature ensures transparent and standardized pricing for university transportation. It allows passengers to check official fares and compare ride options, enables drivers to verify charges, and provides admins with tools to manage the fare chart.
 <img width="892" height="805" alt="view_fare_ui" src="https://github.com/user-attachments/assets/26b7f072-4e00-418d-a2f2-d10659e8ffa9" />
 
 
