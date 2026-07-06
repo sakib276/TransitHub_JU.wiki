@@ -1,8 +1,8 @@
 # User Login & Registration
-<img width="4080" height="3060" alt="User resistration and login" src="https://github.com/user-attachments/assets/9a840bd9-0264-4807-acc3-feb36bb9b23e" />
+<img width="4080" height="1024" alt="User resistration and login" src="https://github.com/user-attachments/assets/9a840bd9-0264-4807-acc3-feb36bb9b23e" />
 
 # View Available Vehicles
-<img width="4080" height="3060" alt="View availabe vehicles" src="https://github.com/user-attachments/assets/c70315a0-5abf-4ab9-943b-8cabe5d77006" />
+<img width="4080" height="1024" alt="View availabe vehicles" src="https://github.com/user-attachments/assets/c70315a0-5abf-4ab9-943b-8cabe5d77006" />
 
 # Request a Ride
 
