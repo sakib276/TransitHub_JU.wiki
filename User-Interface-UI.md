@@ -19,8 +19,15 @@ The **Join Queue** page allows users to enter a waiting queue when no immediate 
 # Join Shared Ride
 
 # Update Vehicle Status
+The **Update Vehicle Status** feature helps the driver as well as the administrator to update the status of the vehicle and it has a number of scenarios related to the user. In this section of **UI Design** I have tried to draw some of these scenarios. The error or exceptional scenarios were not included in this such as network error UI, Missing Field etc.
+
+<img width="768" height="555" alt="18534" src="https://github.com/user-attachments/assets/0d2a6326-e41e-43f3-850d-cb8bc7fc6592" />
+
 
 # Submit a Complaint
+The **Submit a Complaint** feature helps the system to be reliable to it's users and keep an accountability to the user's ease of journey. The main scenario was drawn in the perspective of the passenger, driver and the administrator.
+
+<img width="768" height="555" alt="18535" src="https://github.com/user-attachments/assets/feb3bee7-209d-4671-98c2-201cdf7d4c89" />
 
 # Receive Notifications
 
