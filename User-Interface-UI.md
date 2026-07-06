@@ -15,7 +15,7 @@ The **Join Queue** page allows users to enter a waiting queue when no immediate 
 <img width="892" height="805" alt="visily-rideflow-queue-status-dashboard" src="https://github.com/user-attachments/assets/a611b1dd-8aa4-4ae4-93e1-07183dde6e4a" />
 
 # View Fare
-<img width="3839" height="2765" alt="view_fare_ui" src="https://github.com/user-attachments/assets/26b7f072-4e00-418d-a2f2-d10659e8ffa9" />
+<img width="892" height="805" alt="view_fare_ui" src="https://github.com/user-attachments/assets/26b7f072-4e00-418d-a2f2-d10659e8ffa9" />
 
 
 # Join Shared Ride
