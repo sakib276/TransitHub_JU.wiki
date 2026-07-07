@@ -34,8 +34,15 @@ The **Submit a Complaint** feature helps the system to be reliable to it's users
 <img width="768" height="555" alt="18535" src="https://github.com/user-attachments/assets/feb3bee7-209d-4671-98c2-201cdf7d4c89" />
 
 # Receive Notifications
+The Receive Notifications feature helps users stay informed about important updates related to their journeys, ensuring a smooth and convenient travel experience. It delivers timely alerts such as ride confirmations, vehicle arrival, schedule changes, cancellations, and emergency announcements. The main scenario was drawn from the perspective of the passenger, driver, and the administrator.
+<img width="3000" height="4000" alt="1000075413" src="https://github.com/user-attachments/assets/9f80436a-0727-481e-ab3a-6e5ea8e0ade1" />
+
 
 # View Trip History
+
+The View Trip History feature helps users keep a record of their previous journeys, making it easier to review travel details and maintain personal travel records. It allows users to view information such as trip dates, routes, fares, and ride status, promoting transparency and convenience. The main scenario was drawn from the perspective of the passenger and the administrator.
+<img width="7500" height="5625" alt="1000075414" src="https://github.com/user-attachments/assets/c9325f91-b9c8-49d0-8a83-0e1887687b18" />
+
 
 # Manage Vehicles & Drivers
 
