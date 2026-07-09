@@ -21,6 +21,8 @@ The **View Fare** feature ensures transparent and standardized pricing for unive
 
 
 # Join Shared Ride
+The following wireframes illustrate the main user interfaces for the **View Fare**, **Shared Ride Search & Join**, and **Driver Ride Management** features. These interfaces are designed based on the corresponding user stories and demonstrate the primary user interactions within the TransitHub_JU system.
+<img width="659" height="659" alt="IMG_0657" src="https://github.com/user-attachments/assets/0a8c8d20-8530-4743-bb66-343bc1045bcb" />
 
 # Update Vehicle Status
 The **Update Vehicle Status** feature helps the driver as well as the administrator to update the status of the vehicle and it has a number of scenarios related to the user. In this section of **UI Design** I have tried to draw some of these scenarios. The error or exceptional scenarios were not included in this such as network error UI, Missing Field etc.
