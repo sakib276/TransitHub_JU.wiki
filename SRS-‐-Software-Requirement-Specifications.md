@@ -1,0 +1,1 @@
+It is a comprehensive document that serves as a blueprint for a software project, detailing the functional and non-functional requirements, system behaviors, and constraints that a software product must meet before development begins
