@@ -49,7 +49,7 @@ class busRoute { // Starts with lowercase
 }
 ```
 
-**ESLint Rule:** `new-cap`
+**ESLint Rule:** eslint: [new-cap](https://eslint.org/docs/rules/new-cap)
 
 ### 1.3 Constants
 
@@ -123,7 +123,7 @@ function fetchSchedule() {
 }
 ```
 
-**ESLint Rule:** `indent`
+**ESLint Rule:**  eslint: [indent](https://eslint.org/docs/rules/indent)
 
 ### 2.2 Space Before Leading Brace
 
@@ -141,7 +141,7 @@ function getStop(){ // No space before brace
 }
 ```
 
-**ESLint Rule:** `space-before-blocks`
+**ESLint Rule:** eslint: [space-before-blocks](https://eslint.org/docs/rules/space-before-blocks)
 
 ### 2.3 Spaces for Conditional Statements
 
@@ -161,7 +161,7 @@ if(isDelayed) { // Missing space before (
 }
 ```
 
-**ESLint Rule:** `keyword-spacing`
+**ESLint Rule:** eslint: [keyword-spacing](https://eslint.org/docs/rules/keyword-spacing)
 
 ### 2.4 Spacing
 
@@ -233,7 +233,7 @@ function start() { // Multiple blank lines above
 }
 ```
 
-**ESLint Rule:** `no-multiple-empty-lines`
+**ESLint Rule:**  eslint: [no-multiple-empty-lines](https://eslint.org/docs/rules/no-multiple-empty-lines)
 
 ---
 
