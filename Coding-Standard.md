@@ -28,8 +28,7 @@ function get_route_details() { // Uses underscores instead of camelCase
 }
 ```
 
-**ESLint Rule:** `id-length`, `camelcase`
-
+**ESLint Rule:** [id-length](eslint: id-length)eslint: [id-length](https://eslint.org/docs/rules/id-length),  [camelcase](https://eslint.org/docs/rules/camelcase)
 ### 1.2 Class and Constructors
 
 Use **PascalCase** only when naming constructors or classes.
