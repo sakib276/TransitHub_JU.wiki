@@ -1,4 +1,3 @@
-# Meeting Agenda 1
 
 ## Date/Location
 **23-June-2026 at 10:00 PM via Google Meet**
