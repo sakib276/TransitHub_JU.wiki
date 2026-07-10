@@ -47,5 +47,11 @@ The View Trip History feature helps users keep a record of their previous journe
 
 
 # Manage Vehicles & Drivers
+From a passenger’s side, this feature is all about removing that awkward guessing game when a car pulls up. The moment your ride is confirmed, the screen shifts to give you everything you need to double-check your ride safely.
+
+<img width="512" alt="CamScanner 25-6-26 18 12(1)_2" src="https://github.com/user-attachments/assets/458f1a3d-eb4b-45b6-8cda-4d1b5f673ea5" />
 
 # Report Emergency
+When you're in the middle of a trip, the app's priority completely flips to your safety. If something goes sideways—whether it's an accident or you just feel unsafe—you have a direct line to help without having to scramble.
+
+<img width="512" alt="CamScanner 25-6-26 18 12(1)_1" src="https://github.com/user-attachments/assets/c34254c0-afed-4cfd-9c82-c9e4a6f41ac3" />
