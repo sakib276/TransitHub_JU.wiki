@@ -28,7 +28,7 @@ function get_route_details() { // Uses underscores instead of camelCase
 }
 ```
 
-**ESLint Rule:** [id-length](eslint: id-length)eslint: [id-length](https://eslint.org/docs/rules/id-length),  [camelcase](https://eslint.org/docs/rules/camelcase)
+**ESLint Rule:** eslint: [id-length](https://eslint.org/docs/rules/id-length),  [camelcase](https://eslint.org/docs/rules/camelcase)
 ### 1.2 Class and Constructors
 
 Use **PascalCase** only when naming constructors or classes.
@@ -183,7 +183,7 @@ function calculateFare(distance,rate){ // No space after comma
 }
 ```
 
-**ESLint Rule:** `space-infix-ops`, `comma-spacing`
+**ESLint Rule:** eslint: [space-infix-ops](https://v4.eslint.style/rules/default/space-infix-ops),  [comma-spacing](http://eslint.org/docs/latest/rules/comma-spacing)
 
 ### 2.5 Curly Brackets
 
@@ -205,7 +205,7 @@ if (isDelayed) notifyPassengers(); // Missing braces
 for (let i = 0; i < stops.length; i++) console.log(stops[i]); // Missing braces
 ```
 
-**ESLint Rule:** `brace-style`, `curly`
+**ESLint Rule:** eslint: [brace-style](https://v4.eslint.style/rules/default/brace-style),  [curly](http://eslint.org/docs/latest/rules/curly)
 
 ### 2.6 Blank Lines
 
