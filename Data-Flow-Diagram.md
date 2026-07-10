@@ -2,7 +2,7 @@ The data flow diagram shows the relations among actors, processes and databases 
 
 
 ## Authors
-Prepared by Nourin Mahmuda Dina (ND), Nazmus Sakib (NS), Sayma Tasnim (ST)
+Prepared by Nourin Mahmoda Dina (ND), Nazmus Sakib (NS), Sayma Tasnim (ST)
 
 ---
 
