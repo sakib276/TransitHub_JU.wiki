@@ -178,6 +178,3 @@ The administrator requests reports and transportation statistics through the **R
 
 ---
 
-# Summary
-
-The Level 1 Data Flow Diagram of **TransitHub_JU** presents the overall movement of data within the transportation management system. It demonstrates how passengers, drivers, and administrators interact with system processes and databases to support user authentication, ride management, queue handling, driver operations, notifications, and reporting. The modular design ensures efficient data processing, reliable communication, and effective management of university transportation services.
