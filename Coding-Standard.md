@@ -321,7 +321,7 @@ function init() {
 }
 ```
 
-**ESLint Rule:** `spaced-comment`
+**ESLint Rule:** eslint: [space-comment](https://v4.eslint.style/rules/default/space-comment)
 
 ### 4.2 Multi-line Comments
 
@@ -347,7 +347,7 @@ function calculateFare(distance) {
 }
 ```
 
-**ESLint Rule:** `spaced-comment`
+**ESLint Rule:** eslint: [multiline-comment](https://eslint.org/docs/latest/rules/multiline-comment-style)
 
 ### 4.3 JSDoc Comments
 
@@ -375,7 +375,7 @@ function calculateFare(distance) {
 }
 ```
 
-**ESLint Rule:** `eslint-plugin-jsdoc`
+**ESLint Rule:**  eslint: [eslint-plugin-jsdoc](https://eslint.org/docs/latest/rules/require-jsdoc)
 
 ---
 
