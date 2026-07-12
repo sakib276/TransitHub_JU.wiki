@@ -29,5 +29,5 @@
 | Create and upload Coding Standards Wiki page | Anika Akter (AA) | 05-07-2026 |
 | Create and upload Documentation Tools Wiki page | Anika Tasnim (AT) | 05-07-2026 |
 | Create and upload Software Requirements Specification (SRS) Wiki page | Busrana Alme (BA) | 09-07-2026 |
-| Create and upload Project Flow Diagram | Nazmus Sakib (NS), Sayma Mitu (SM), Nowrin Dina (ND) | 09-07-2026 |
-| Create and upload Data Flow Diagram (DFD) | Nazmus Sakib (NS), Sayma Mitu (SM), Nowrin Dina (ND) | 09-07-2026 |
+| Create and upload Project Flow Diagram | Nazmus Sakib (NS), Sayma Mitu (SM), Nourin Dina (ND) | 09-07-2026 |
+| Create and upload Data Flow Diagram (DFD) | Nazmus Sakib (NS), Sayma Mitu (SM), Nourin Dina (ND) | 09-07-2026 |
