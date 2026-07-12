@@ -1,6 +1,4 @@
-# Here's the Project flow diagram
 
-# Project Flow Diagram
 
 The Project Flow Diagram illustrates the overall workflow of the **TransitHub_JU** system. It provides a high-level overview of how users interact with the application, starting from the landing page through authentication and role-based functionalities.
 
