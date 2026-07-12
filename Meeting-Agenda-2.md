@@ -1,4 +1,3 @@
-# Meeting Agenda 2
 
 **Date/Location**  
 04-July-2026 at 10:00 PM via Google Meet
