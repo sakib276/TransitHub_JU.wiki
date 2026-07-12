@@ -10,6 +10,12 @@ The Project Flow Diagram illustrates the overall workflow of the **TransitHub_JU
 - **Busrana Alme (BA)**
 
 ---
+The system supports three primary user roles:
+
+- **Passenger (User)** – Can register, log in, view available vehicles, check pooled seats, request rides, view fare information, receive notifications, share rides, view trip history, and submit complaints or feedback.
+- **Driver** – Can log in, manage trip-related activities, access trip history, and respond to user interactions within the system.
+- **Admin** – Can log in to manage the platform by registering new vehicles, registering new drivers, monitoring system logs, and overseeing overall system operations.
+
 
 ## Is shows the workflow
 <img width="850" height="550" alt="Project Flow Screen and Flow" src="https://github.com/user-attachments/assets/7885a9ba-aac0-4be6-aea2-438f4fc1b4e6" />
