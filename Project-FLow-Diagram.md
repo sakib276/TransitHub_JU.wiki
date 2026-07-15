@@ -1,35 +1,198 @@
 
 
-The Project Flow Diagram illustrates the overall workflow of the **TransitHub_JU** system. It provides a high-level overview of how users interact with the application, starting from the landing page through authentication and role-based functionalities.
+# Project Flow Diagram (PFD)
+
+The **Project Flow Diagram (PFD)** illustrates the overall workflow of the **TransitHub_JU** system. It provides a high-level representation of how passengers, drivers, and administrators interact with the application, from authentication to trip completion and system management.
 
 
+## Authors
 ## Prepared By
-
 
 - **Nazmus Sakib (NS)**
 - **Nourin Dina (ND)**
-- **Sayma Mitu (SM)**
+- **Sayma Tasnim (ST)**
+
+
 
 ---
-The system supports three primary user roles:
 
-- **Passenger (User)** – Can register, log in, view available vehicles, check pooled seats, request rides, view fare information, receive notifications, share rides, view trip history, and submit complaints or feedback.
-- **Driver** – Can log in, manage trip-related activities, access trip history, and respond to user interactions within the system.
-- **Admin** – Can log in to manage the platform by registering new vehicles, registering new drivers, monitoring system logs, and overseeing overall system operations.
-
+## Data Flow Diagram Using Software Tool (draw io)
 <img width="850" height="550" alt="pfd" src="https://github.com/user-attachments/assets/5cd6cad6-790c-4cd6-897a-2bf798671a54" />
 
-This diagram represents the navigation flow and interaction between the major modules of the application, providing a clear understanding of the system's functionality and user journey.
-## Is shows the workflowThe system supports three primary user roles:
 
-- **Passenger (User)** – Can register, log in, view available vehicles, check pooled seats, request rides, view fare information, receive notifications, share rides, view trip history, and submit complaints or feedback.
-- **Driver** – Can log in, manage trip-related activities, access trip history, and respond to user interactions within the system.
-- **Admin** – Can log in to manage the platform by registering new vehicles, registering new drivers, monitoring system logs, and overseeing overall system operations.
 
-<img width="850" height="550" alt="pfd" src="https://github.com/user-attachments/assets/5cd6cad6-790c-4cd6-897a-2bf798671a54" />
-
-This diagram represents the navigation flow and interaction between the major modules of the application, providing a clear understanding of the system's functionality and user journey.
-## Is shows the workflow
-<img width="850" height="550" alt="Project Flow Screen and Flow" src="https://github.com/user-attachments/assets/7885a9ba-aac0-4be6-aea2-438f4fc1b4e6" />
+## Hand-drawn Data Flow Diagram
 
 <img width="850" height="550" alt="Project Flow Screen and Flow" src="https://github.com/user-attachments/assets/7885a9ba-aac0-4be6-aea2-438f4fc1b4e6" />
+
+
+
+---
+
+## Workflow Description
+
+### 1. User Authentication
+
+- Users start the application by logging in or registering.
+- The system validates the user's credentials.
+- Invalid credentials display an error message.
+- After successful authentication, users are redirected based on their assigned role:
+  - Passenger
+  - Driver
+  - Administrator
+
+---
+
+## Passenger Workflow
+
+After logging in, passengers can access the following features:
+
+- View Bus Schedule
+- Request a Ride
+- Join Ride Queue
+- View Notifications
+- Read Notifications
+- View Trip History
+- Manage Profile and Settings
+
+### Ride Request Process
+
+1. Passenger selects a vehicle.
+2. The system checks vehicle availability.
+3. If a vehicle is available:
+   - Fare is generated.
+   - A driver is assigned.
+4. If no vehicle is available:
+   - Passenger is placed in the waiting queue.
+
+---
+
+### Trip Execution
+
+Once a driver is assigned:
+
+- Driver accepts the ride.
+- Live trip begins.
+- Passenger completes the journey.
+- Passenger can:
+  - Rate the journey.
+  - Submit a complaint.
+  - Save the trip history.
+
+---
+
+## Driver Workflow
+
+After logging in, drivers can:
+
+- View assigned rides.
+- Accept or reject ride requests.
+- Update current location.
+- Start the trip.
+- Complete the ride.
+- Update ride status.
+- Log out of the system.
+
+Rejected ride requests are returned to the ride management process for reassignment.
+
+---
+
+## Administrator Workflow
+
+Administrators are responsible for managing the overall transportation system.
+
+Available administrative functions include:
+
+- Manage Users
+- Manage Drivers
+- Manage Vehicles
+- Manage Bus Schedules
+- Review Complaints
+- Send Notifications
+- View Reports and Analytics
+- Configure System Settings
+
+Administrators can also log out securely after completing management tasks.
+
+---
+
+## Notification Management
+
+The notification module automatically informs users about important events such as:
+
+- Ride assignment
+- Driver acceptance
+- Queue updates
+- Trip status
+- Administrative announcements
+
+Notifications are:
+
+1. Generated by the Ride Management, Queue Management, and Driver Management modules.
+2. Processed by the Notification Management module.
+3. Stored in the Notification Database.
+4. Delivered to both passengers and drivers.
+
+---
+
+## Major Decision Points
+
+The Project Flow Diagram contains several important decision nodes:
+
+- Credential validation
+- User role identification
+- Vehicle availability
+- Driver ride acceptance
+
+These decision points determine the subsequent workflow within the system.
+
+---
+
+## Key Modules
+
+### Passenger Module
+
+- Authentication
+- Bus Schedule
+- Ride Request
+- Ride Queue
+- Notifications
+- Trip History
+- Complaint Submission
+- Rating System
+
+### Driver Module
+
+- Driver Login
+- Assigned Ride
+- Ride Acceptance
+- Live Trip
+- Status Update
+
+### Administrator Module
+
+- User Management
+- Driver Management
+- Vehicle Management
+- Bus Schedule Management
+- Complaint Review
+- Notification Management
+- Reports & Analytics
+- System Settings
+
+---
+
+## System Outcome
+
+The Project Flow Diagram ensures that:
+
+- Users are authenticated securely.
+- Ride requests are processed efficiently.
+- Drivers receive and manage assigned rides.
+- Administrators can monitor and control transportation services.
+- Notifications are delivered in real time.
+- Trip records are maintained for future reference.
+- Complaints and feedback are handled systematically.
+
+---
+
