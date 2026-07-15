@@ -17,6 +17,9 @@ The **Project Flow Diagram (PFD)** illustrates the overall workflow of the **Tra
 ---
 
 ## Data Flow Diagram Using Software Tool (draw io)
+
+<img width="1231" height="917" alt="PFD fnal drawio" src="https://github.com/user-attachments/assets/a8c91396-79bd-4527-84d5-e5eb56a2d5ba" />
+
 <img width="850" height="550" alt="pfd" src="https://github.com/user-attachments/assets/5cd6cad6-790c-4cd6-897a-2bf798671a54" />
 
 
