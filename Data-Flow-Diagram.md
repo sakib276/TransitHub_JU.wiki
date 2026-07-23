@@ -51,8 +51,8 @@ The **Level 0 DFD** presents a high-level overview of the entire **TransitHub_JU
 ## Description
 
 The **Level 1 DFD** decomposes the **TransitHub_JU** system into its major functional modules. Each module interacts with the appropriate database and exchanges information with users.
+<img width="707" height="693" alt="DFD L2 drawio" src="https://github.com/user-attachments/assets/cf8acf00-66f5-4eca-b1b6-d7c351d724d2" />
 
-<img width="707" height="693" alt="DFD L2" src="https://github.com/user-attachments/assets/76865288-b8c7-4c5f-9b28-9657070d67bb" />
 
 
 ## Main Processes
