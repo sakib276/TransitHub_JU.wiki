@@ -24,7 +24,7 @@ Using MVC ensures that changes made to one component have minimal impact on the 
 
 The MVC architectural pattern is widely used in web-based applications because it separates user interface components from application logic and data management. In **TransitHub_JU**, the frontend is developed using **React (Vite)**, which serves as the **View**, while the backend is built with **Node.js and Express**, where **Controllers** handle API requests and interact with **Models** for business logic and database operations. Communication between the frontend and backend is performed through RESTful APIs, ensuring a clear separation of responsibilities.
 
-## Project Structure
+### 4.4 Project Structure
 
 ```text
 TransitHub_JU/
@@ -76,7 +76,7 @@ For **TransitHub_JU**, MVC provides a structured development approach where the 
 
 ---
 
-### 4.4 Practical Example
+### 4.5 Practical Example
 
 **Scenario: Passenger Requests a Ride**
 
@@ -91,7 +91,7 @@ For **TransitHub_JU**, MVC provides a structured development approach where the 
 
 ---
 
-### 4.5 Advantages of Using MVC in TransitHub_JU
+### 4.6 Advantages of Using MVC in TransitHub_JU
 
 - **Separation of Concerns:** User interface, business logic, and data management are kept independent.
 - **Maintainability:** Changes to one component have minimal impact on the others.
