@@ -81,7 +81,7 @@ This Level 2 DFD decomposes **Process 1.0: User Management** into sub-processes:
 ### 2. Ride and Fare Management (Process 2.0)
 
 This Level 2 diagra
-<img width="8000" height="500" alt="Ride and Fair management" src="https://github.com/user-attachments/assets/ec0892d8-0432-44e1-993b-56202978eb4c" />
+<img width="8000" height="200" alt="Ride and Fair management" src="https://github.com/user-attachments/assets/ec0892d8-0432-44e1-993b-56202978eb4c" />
 m expands **Process 2.0: Ride & Fare Management**:
 
 - **2.1 Request Ride** → Accepts ride request from user
@@ -101,7 +101,7 @@ m expands **Process 2.0: Ride & Fare Management**:
 ---
 
 ### 3. Queue Management (Process 3.0)
-<img width="8000" height="500" alt="Queue Mangement" src="https://github.com/user-attachments/assets/97cccf37-eac9-4a98-8eba-4015bc23aa18" />
+<img width="8000" height="300" alt="Queue Mangement" src="https://github.com/user-attachments/assets/97cccf37-eac9-4a98-8eba-4015bc23aa18" />
 
 This diagram represents **Process 3.0: Queue Management**:
 
@@ -119,7 +119,7 @@ This diagram represents **Process 3.0: Queue Management**:
 
 ---
 ### 4. Vehicle Management (Process 4.0)
-<img width="8000" height="500" alt="Vehicle Management" src="https://github.com/user-attachments/assets/656668ef-c80f-4c43-8f69-408095cf2848" />
+<img width="8000" height="300" alt="Vehicle Management" src="https://github.com/user-attachments/assets/656668ef-c80f-4c43-8f69-408095cf2848" />
 
 This diagram details **Process 4.0: Vehicle Management**:
 
@@ -137,7 +137,7 @@ This diagram details **Process 4.0: Vehicle Management**:
 
 ---
 ### 5. Complaint and Emergency Management (Process 5.0)
-<img width="8000" height="500" alt="Complain and Emergency management" src="https://github.com/user-attachments/assets/48ae56d7-8f02-443e-83ac-7f3611e0edf3" />
+<img width="8000" height="300" alt="Complain and Emergency management" src="https://github.com/user-attachments/assets/48ae56d7-8f02-443e-83ac-7f3611e0edf3" />
 
 This diagram expands **Process 5.0: Complaint & Emergency Management**:
 
@@ -157,7 +157,7 @@ This diagram expands **Process 5.0: Complaint & Emergency Management**:
 ---
 
 ### 6. Notification and Trip History (Process 6.0)
-<img width="8000" height="500" alt="Notification and Trip history" src="https://github.com/user-attachments/assets/cd40f744-2656-46e4-b169-a9aafdfc75f3" />
+<img width="8000" height="300" alt="Notification and Trip history" src="https://github.com/user-attachments/assets/cd40f744-2656-46e4-b169-a9aafdfc75f3" />
 
 This Level 2 DFD explains **Process 6.0: Notification & Trip History**:
 
