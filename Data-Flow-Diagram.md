@@ -57,7 +57,8 @@ Each process shows how data flows between:
 - Internal processes  
 - Data stores  
 
-📎 *Diagram will be added by team member*
+<img width="1429" height="771" alt="19307" src="https://github.com/user-attachments/assets/03f0f57e-0b86-4586-b32f-bd2d7b2c50b2" />
+
 
 ---
 ## Level 2 Data Flow Diagrams
