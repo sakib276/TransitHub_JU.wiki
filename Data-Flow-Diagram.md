@@ -62,7 +62,7 @@ Each process shows how data flows between:
 ## Level 2 Data Flow Diagrams
 
 ### 1. User Management (Process 1.0)
-<img width="1024" height="1364" alt="User Management" src="https://github.com/user-attachments/assets/7e724d53-e10c-481c-b58f-373d695670ce" />
+<img width="4096" height="2048" alt="User Management" src="https://github.com/user-attachments/assets/7e724d53-e10c-481c-b58f-373d695670ce" />
 
 This Level 2 DFD decomposes **Process 1.0: User Management** into sub-processes:
 
