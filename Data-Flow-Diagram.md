@@ -36,7 +36,8 @@ The **Level 0 DFD** represents the entire system as a single process and shows t
 - Shows **major inputs and outputs**
 - Does **not include internal details**
 
-📎 *Diagram will be added by team member*
+<img width="1013" height="561" alt="DFD Level 0" src="https://github.com/user-attachments/assets/b82f9e6d-bd2b-45a3-a866-9a25b2587189" />
+
 
 ---
 
