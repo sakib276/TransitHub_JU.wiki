@@ -1,4 +1,3 @@
-# Architectural Pattern
 
 ## Selected Architectural Pattern: Model–View–Controller (MVC)
 
