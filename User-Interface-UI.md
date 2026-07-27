@@ -47,7 +47,8 @@ The Receive Notifications feature helps users stay informed about important upda
 The View Trip History feature helps users keep a record of their previous journeys, making it easier to review travel details and maintain personal travel records. It allows users to view information such as trip dates, routes, fares, and ride status, promoting transparency and convenience. The main scenario was drawn from the perspective of the passenger and the administrator.
 
 
-<img width="1536" height="1024" alt="View Trip History" src="https://github.com/user-attachments/assets/3227391d-1c7e-4c2e-a940-9df1d0e57441" />
+<img width="1535" height="1024" alt="View Trip History" src="https://github.com/user-attachments/assets/81f4524a-76ad-4c2b-ac4e-4e550cf101f8" />
+
 
 
 # Manage Vehicles & Drivers
