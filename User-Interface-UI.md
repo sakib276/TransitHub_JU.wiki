@@ -1,25 +1,25 @@
 # 1. User Login & Registration:
 ## 1.1 Account Creation
-<img width="1600" height="900" alt="Create-Acc" src="https://github.com/user-attachments/assets/24baad33-820a-401b-a270-73e6f8442212" />
+<img width="1600" height="800" alt="Create-Acc" src="https://github.com/user-attachments/assets/24baad33-820a-401b-a270-73e6f8442212" />
 
 ## 1.2 Passenger Registraion
-<img width="1600" height="900" alt="Passengers-Registration" src="https://github.com/user-attachments/assets/251864e3-c22a-45c1-988d-cdd8e57ce138" />
+<img width="1600" height="800" alt="Passengers-Registration" src="https://github.com/user-attachments/assets/251864e3-c22a-45c1-988d-cdd8e57ce138" />
 
 ## 1.3 Driver Registraion
-<img width="1600" height="900" alt="Driver-Registration" src="https://github.com/user-attachments/assets/57427e90-5383-44b8-974b-dbc7376b171c" />
+<img width="1600" height="800" alt="Driver-Registration" src="https://github.com/user-attachments/assets/57427e90-5383-44b8-974b-dbc7376b171c" />
 
 ## 1.4 Admin Registraion
-<img width="1600" height="900" alt="Admin-Registration" src="https://github.com/user-attachments/assets/fcaabd9c-3ae9-45ba-a827-4ea3cdf4c5d5" />
+<img width="1600" height="800" alt="Admin-Registration" src="https://github.com/user-attachments/assets/fcaabd9c-3ae9-45ba-a827-4ea3cdf4c5d5" />
 
 
 ## 1.5 Login
-<img width="1600" height="1000" alt="Login" src="https://github.com/user-attachments/assets/c1f66a2c-6397-4465-9798-0747fddba874" />
+<img width="1600" height="900" alt="Login" src="https://github.com/user-attachments/assets/c1f66a2c-6397-4465-9798-0747fddba874" />
 
 
 ### Draft for User login and Registration: 
 <img width="4080" height="1024" alt="User resistration and login" src="https://github.com/user-attachments/assets/9a840bd9-0264-4807-acc3-feb36bb9b23e" />
 # 2. View Available Vehicles: 
-<img width="1600" height="1000" alt="Available Vehicles" src="https://github.com/user-attachments/assets/0dff99e9-f63f-4995-b138-09eb535065b0" />
+<img width="1600" height="600" alt="Available Vehicles" src="https://github.com/user-attachments/assets/0dff99e9-f63f-4995-b138-09eb535065b0" />
 
 
 ### Draft View Available Vehicles
