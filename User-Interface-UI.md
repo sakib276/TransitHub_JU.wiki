@@ -18,6 +18,7 @@
 
 ### Draft for User login and Registration: 
 <img width="4080" height="1024" alt="User resistration and login" src="https://github.com/user-attachments/assets/9a840bd9-0264-4807-acc3-feb36bb9b23e" />
+
 # 2. View Available Vehicles: 
 <img width="1600" height="600" alt="Available Vehicles" src="https://github.com/user-attachments/assets/0dff99e9-f63f-4995-b138-09eb535065b0" />
 
