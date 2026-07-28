@@ -521,7 +521,9 @@ export default [
 To check the project:
 
 ```bash
-npm run lint
+npm run lint   # eslint check
+npm run docs      # jsdoc html generate (docs/index.html)
+
 ```
 
 Example output:
