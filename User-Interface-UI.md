@@ -39,11 +39,17 @@ The **Join Queue** page allows users to enter a waiting queue when no immediate 
 # View Fare
 
 The **View Fare** feature ensures transparent and standardized pricing for university transportation. It allows passengers to check official fares and compare ride options, enables drivers to verify charges, and provides admins with tools to manage the fare chart.
+
+<img width="705" height="737" alt="image" src="https://github.com/user-attachments/assets/4fc92f86-5fe7-4c6a-9b42-ce061cbcbffd" />
+
+### Draft for View Fare:
 <img width="892" height="805" alt="view_fare_ui" src="https://github.com/user-attachments/assets/26b7f072-4e00-418d-a2f2-d10659e8ffa9" />
 
 
 # Join Shared Ride
 The following wireframes illustrate the main user interfaces for the **View Fare**, **Shared Ride Search & Join**, and **Driver Ride Management** features. These interfaces are designed based on the corresponding user stories and demonstrate the primary user interactions within the TransitHub_JU system.
+<img width="744" height="736" alt="image" src="https://github.com/user-attachments/assets/e666fdb3-03e3-40eb-97c5-51188c42083d" />
+
 
 # 7.Update Vehicle Status
 The **Update Vehicle Status** feature helps the driver as well as the administrator to update the status of the vehicle and it has a number of scenarios related to the user. In this section of **UI Design** I have tried to draw some of these scenarios. The error or exceptional scenarios were not included in this such as network error UI, Missing Field etc.
