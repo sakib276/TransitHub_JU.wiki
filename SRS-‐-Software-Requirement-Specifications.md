@@ -212,7 +212,7 @@ TransitHub_JU is the one place where ride coordination, vehicle info, fares, not
 
 # 4. Functional Requirements
 
-Each feature below lists user stories by role, followed by numbered acceptance criteria (what "done" looks like, including edge cases). A Priority tag (Must / Should / Could) is suggested for each feature — please confirm with your team before locking scope for the semester.
+Each feature below lists user stories by role, followed by numbered acceptance criteria. A Priority tag (Must / Should / Could) is suggested for each feature.
 
 ---
 
