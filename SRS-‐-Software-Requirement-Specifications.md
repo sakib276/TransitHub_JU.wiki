@@ -345,8 +345,7 @@ As a passenger, I want to join a queue when no vehicle's available, so I get a f
 5. **Queue Closed** — Temporarily closed queues reject new entries.
 6. **Join Failure** — A network issue prompts the passenger to try again.
 
-## FR-4.2 — Passenger: Priority Queue Request (renamed from "Emergency Priority" to avoid confusion with FR-12, Report Emergency — this feature is about queue position, not an active safety alert)
-
+## FR-4.2 — Passenger: Priority Queue Request
 As a passenger, I want to request priority in the queue for a genuine emergency (medical, academic) by submitting proof, so I get moved up fairly.
 
 1. **Request Approved** — Valid proof grants higher priority immediately.
