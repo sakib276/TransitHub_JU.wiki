@@ -42,8 +42,7 @@ The **View Fare** feature ensures transparent and standardized pricing for unive
 
 <img width="705" height="737" alt="image" src="https://github.com/user-attachments/assets/4fc92f86-5fe7-4c6a-9b42-ce061cbcbffd" />
 
-### Draft for View Fare:
-<img width="892" height="805" alt="view_fare_ui" src="https://github.com/user-attachments/assets/26b7f072-4e00-418d-a2f2-d10659e8ffa9" />
+
 
 
 # Join Shared Ride
