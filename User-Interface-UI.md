@@ -44,18 +44,30 @@ The **View Fare** feature ensures transparent and standardized pricing for unive
 
 # Join Shared Ride
 The following wireframes illustrate the main user interfaces for the **View Fare**, **Shared Ride Search & Join**, and **Driver Ride Management** features. These interfaces are designed based on the corresponding user stories and demonstrate the primary user interactions within the TransitHub_JU system.
-<img width="659" height="659" alt="IMG_0657" src="https://github.com/user-attachments/assets/0a8c8d20-8530-4743-bb66-343bc1045bcb" />
 
-# Update Vehicle Status
+# 7.Update Vehicle Status
 The **Update Vehicle Status** feature helps the driver as well as the administrator to update the status of the vehicle and it has a number of scenarios related to the user. In this section of **UI Design** I have tried to draw some of these scenarios. The error or exceptional scenarios were not included in this such as network error UI, Missing Field etc.
+## 7.1 Driver's Status - Available
+<img width="1063" height="563" alt="image" src="https://github.com/user-attachments/assets/43af4c15-e70e-4ba2-ae1e-33e5b368fa39" />
 
-<img width="768" height="555" alt="18534" src="https://github.com/user-attachments/assets/0d2a6326-e41e-43f3-850d-cb8bc7fc6592" />
+## 7.2 Driver's Status - Busy
+<img width="1063" height="563" alt="image" src="https://github.com/user-attachments/assets/ac587037-d11e-49f5-833e-037a2e835a27" />
 
+## 7.3 Admin's Status Updation
+<img width="1063" height="563" alt="image" src="https://github.com/user-attachments/assets/8cfaa75d-9e6c-4fbc-a498-47e57ee2f5d7" />
 
-# Submit a Complaint
+# 8.Submit a Complaint
 The **Submit a Complaint** feature helps the system to be reliable to it's users and keep an accountability to the user's ease of journey. The main scenario was drawn in the perspective of the passenger, driver and the administrator.
 
-<img width="768" height="555" alt="18535" src="https://github.com/user-attachments/assets/feb3bee7-209d-4671-98c2-201cdf7d4c89" />
+## 8.1 Passenger View
+<img width="975" height="490" alt="image" src="https://github.com/user-attachments/assets/c2352a9f-f7c9-43f7-a7c8-482f54c7cfec" />
+
+## 8.2 Driver's View
+<img width="975" height="496" alt="image" src="https://github.com/user-attachments/assets/69a8e56b-0330-42c6-b0b3-854f13b1a70b" />
+
+## 8.3 Admin View
+<img width="975" height="415" alt="image" src="https://github.com/user-attachments/assets/4d96ad5f-d26e-4fd8-93b3-a0a6b22849f3" />
+
 
 # Receive Notifications
 The Receive Notifications feature helps users stay informed about important updates related to their journeys, ensuring a smooth and convenient travel experience. It delivers timely alerts such as ride confirmations, vehicle arrival, schedule changes, cancellations, and emergency announcements. The main scenario was drawn from the perspective of the passenger, driver, and the administrator.
