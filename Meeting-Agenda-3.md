@@ -1,29 +1,14 @@
-# Sprint 1 Meeting Agenda
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Sprint 1 Meeting Agenda</h1><p><strong>Project:</strong> TransitHub_JU</p>
+Date/Location | 22-08-2026 (Saturday), Google Meet
+-- | --
+Attendees | Busrana Alme (BA), Nazmus Sakib (NS), Anika Tasnim (AT), Anika Akter (AA), NoUrin Dina (ND), Sayma Mitu (SM)
+Start Time | 10:00 PM
+End Time | 10:30 PM
+Chair | ND
+Note Takers | BA, NS
 
-## Date/Location
-
-**22-August-2026 at 10:00 PM via Google Meet**
-
-## Information Updates/Reminders
-
-* Finalize the Sprint 1 objectives and deliverables.
-* Review the Sprint 1 backlog and prioritize selected features.
-* Assign responsibilities to all team members.
-* Set up the GitHub workflow and development environment.
-* Ensure all team members understand their assigned tasks and deadlines.
-
-## Decision Needed
-
-* Decision about the features to be implemented in Sprint 1.
-* Decision about task allocation among team members.
-* Decision about the Sprint 1 completion date.
-
-## General Items
-
-* Review the project requirements and Sprint 1 backlog.
-* Assign development tasks and responsibilities to all team members.
-* Set up the GitHub repository workflow and development environment.
-* Begin implementation of the selected Sprint 1 features.
-* Update the **GitHub Wiki** with Sprint 1 progress.
-* Track development progress through the project management board.
-* Confirm task deadlines and Sprint 1 completion date.
+<h2>Decisions</h2><ul><li><p>Finalize Sprint 1 objectives and deliverables.</p></li><li><p>Prioritize features for Sprint 1.</p></li><li><p>Assign tasks and responsibilities to all team members.</p></li></ul><h2>Actions</h2><ol><li><p>Review project requirements and Sprint 1 backlog.</p></li><li><p>Assign development tasks and responsibilities.</p></li><li><p>Set up the GitHub workflow and development environment.</p></li><li><p>Begin implementing the selected features.</p></li><li><p>Update the project Wiki with Sprint 1 progress.</p></li><li><p>Set the Sprint 1 completion date.</p></li></ol></body></html><!--EndFragment-->
+</body>
+</html>
