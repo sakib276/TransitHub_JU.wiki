@@ -379,12 +379,13 @@ function calculateFare(distance) {
 
 ---
 
-## 5. File and Folder Naming
+## 5. File, Folder and Branch Naming
 
 Consistent file and folder naming makes the codebase easier to navigate and maintain, regardless of which developer created the files.
 
 **Rules**
 
+- All the Branch name should be in format **feature/lower letters in kabab-case**.
 - All filenames must use **kebab-case** (lowercase letters with hyphens).
 - Do not use **spaces**, **uppercase letters**, or **underscores** in filenames.
 - Name each file after its primary export (one main export per file).
@@ -392,11 +393,13 @@ Consistent file and folder naming makes the codebase easier to navigate and main
 
 ```text
 // Good Practice
+feature/update-vehicle-status
 route-service.js
 route-service.test.js
 bus-schedule-card.js
 
 // Bad Practice
+Update-Vehicle-Status  // Uppercase letters without feature description
 RouteService.js       // Uppercase letters
 route_service.js      // Underscores instead of hyphens
 Bus Schedule Card.js  // Spaces
