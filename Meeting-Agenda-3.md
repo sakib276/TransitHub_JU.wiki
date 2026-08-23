@@ -1,10 +1,9 @@
 # Sprint 1 Meeting Agenda
 
-**Project:** TransitHub_JU
-**Date/Location:** 22-08-2026 (Saturday), Google Meet
+**Date/Location: 22-08-2026 (Saturday), Google Meet**
 **Start Time:** 10:00 PM
 **End Time:** 10:30 PM
-**Chair:** NoUrin Dina (ND)
+**Chair: NoUrin Dina (ND)
 **Note Takers:** Busrana Alme (BA), Nazmus Sakib (NS)
 
 ## Attendees
