@@ -173,13 +173,220 @@
 > *Daily meeting summary to be added.*
 
 ---
+# Scrum Daily Meeting 2
 
+## AT
+
+**What I did**
+
+- Refactored the project structure to follow a standard shared architecture.
+- Started frontend development of the **Ride Request** feature.
+- Developed the initial unit tests using **Vitest** following the TDD approach.
+
+**Problems faced**
+
+- While applying Test-Driven Development (TDD), it was difficult to predict the final frontend implementation, so several tests had to be revised as the UI evolved.
+
+**What I will do**
+
+- Continue developing the frontend for the Driver and Admin Ride Request modules.
+
+---
+
+## AA
+
+**What I did**
+
+- Implemented the **Update Vehicle Status** UI for the Driver according to the SRS.
+- Generated JSDoc documentation for the implemented components.
+- Applied ESLint to maintain the project's coding standards.
+- Tested the basic frontend functionality.
+
+**Problems faced**
+
+- Faced difficulties while working on the backend implementation.
+- Had challenges understanding and implementing the Admin-side vehicle status interface.
+
+**What I will do**
+
+- Connect the feature with the database.
+- Design and implement the required API endpoints.
+- Realign the code with the project coding standards.
+- Test the APIs and complete the remaining Admin-side functionality.
+
+---
+
+## ND
+
+**What I did**
+
+- Implemented the initial **Receive Notification** UI.
+- Created the Notifications page and reusable Notification Card components.
+- Added read/unread states, notification details, and filtering functionality.
+- Followed the project's coding and JSDoc standards.
+
+**Problems faced**
+
+- Modified the UI because some design details were unavailable in the Notifications database table.
+- Ensured compatibility with the existing project structure.
+
+**What I will do**
+
+- Implement notification retrieval and read-status functionality.
+- Test the feature and resolve integration issues.
+
+---
+
+## NS
+
+**What I did**
+
+- Designed and implemented the complete **View Fare** UI following the MVC architecture.
+- Implemented role-specific logic for Passenger, Driver, and Administrator modules.
+- Applied project coding standards, meaningful naming conventions, and ESLint rules.
+- Generated comprehensive JSDoc documentation for components, hooks, and services.
+- Completed the frontend implementation of the View Fare feature.
+
+**Problems faced**
+
+- Managing the multi-role file structure and overall state flow was challenging.
+- Maintaining strict ESLint compliance together with detailed JSDoc documentation was time-consuming.
+
+**What I will do**
+
+- Design and implement the required REST API endpoints.
+- Set up the database schema and backend integration.
+- Connect the frontend with backend APIs for dynamic data handling.
+- Write unit and integration tests for end-to-end functionality.
+
+---
+
+## BA
+
+> *Scrum 2 summary to be added.*
+
+---
+
+## SM
+
+> *Scrum 2 summary to be added.*
+
+# Scrum Daily Meeting 3
+
+## AT
+
+**What I did**
+
+- Completed all three frontend pages for the **Ride Request** feature: Passenger, Driver, and Admin.
+- Performed comprehensive unit testing using **Vitest** with the current hardcoded frontend data and demo form inputs.
+
+**Problems faced**
+
+- Designing an interface that is simple and intuitive for both passengers and drivers.
+- Planning a backend database structure that supports collaborative development across team features.
+
+**What I will do**
+
+- Complete the JSDoc documentation.
+- Build the backend implementation and required API endpoints.
+
+---
+
+## AA
+
+**What I did**
+
+- Realigned the existing code with the project's coding standards.
+- Successfully ran and tested the frontend locally.
+
+**Problems faced**
+
+- Could not establish a connection between the frontend and the database.
+- Faced difficulties implementing and integrating the required APIs.
+
+**What I will do**
+
+- Continue connecting the backend with the frontend.
+- Implement and integrate the remaining APIs.
+- Write and execute tests to verify functionality.
+
+---
+
+## NS
+
+**What I did**
+
+- Fixed and polished frontend issues and UI bugs.
+- Conducted testing and executed test cases through the terminal.
+
+**Problems faced**
+
+- Had difficulty understanding the testing setup and interpreting test results.
+- Failed to establish the database connection.
+
+**What I will do**
+
+- Troubleshoot and establish the database connection.
+- Build the required backend APIs.
+- Integrate the backend with the frontend.
+- Test the backend endpoints.
+
+---
+
+## BA
+
+**What I did**
+
+- Improved the Registration feature.
+- Added documentation.
+- Began implementing the feature using the TDD approach.
+
+**Problems faced**
+
+- Managing multiple development tools simultaneously.
+- Missed the deadline for completing the feature.
+- Could not push the latest updates.
+
+**What I will do**
+
+- Focus on completing TDD implementation.
+- Maintain proper documentation.
+- Improve time management.
+
+---
+
+## ND
+
+**What I did**
+
+- Created test cases for the **Receive Notification** feature.
+- Tested notification retrieval, read/unread states, filtering, and notification details.
+- Added and updated Vitest and React Testing Library tests.
+- Fixed issues related to asynchronous API calls and notification state updates.
+
+**Problems faced**
+
+- Some tests failed because the mocked notification data did not match the UI behavior.
+- Encountered issues with asynchronous rendering and state updates during testing.
+
+**What I will do**
+
+- Begin the backend implementation.
+- Connect the notification feature to the MySQL database.
+- Implement REST APIs for retrieving and managing notifications.
+- Integrate the backend with the frontend and test the complete workflow.
+
+---
+
+## SM
+
+> *Scrum 3 summary to be added.*
 # Sprint Progress
 
 | Task | Status |
 |------|--------|
-| Sprint planning completed | ✅ |
-| GitHub workflow established | ✅ |
-| Common project structure finalized | ✅ |
-| Feature implementation started | ⏳ |
-| Sprint 1 completed | ⏳ |
+| Sprint planning completed | ✅ Completed |
+| GitHub workflow established | ✅ Completed |
+| Common project structure finalized | ✅ Completed |
+| Feature implementation started | ✅ Completed |
+| Sprint 1 completed | ✅ Completed |
