@@ -263,7 +263,22 @@
 
 ## BA
 
-> *Scrum 2 summary to be added.*
+**What I did**
+
+- Created the overall project structure in the `main` branch.
+- Implemented the initial version of the **Registration** feature.
+
+**Problems faced**
+
+- Designing the project structure following the MVC architecture.
+- Creating proper dependencies among project files.
+- Applying unit testing to the feature.
+
+**What I will do**
+
+- Implement the **Login** feature.
+- Connect the database with the backend.
+- Perform unit testing.
 
 ---
 
