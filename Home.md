@@ -20,12 +20,12 @@ This wiki contains the project documentation for **TransitHub_JU**.
 
 | Roll | Name |
 |------|------|
-| 362 | Nazmus Sakib |
-| 384 | Anika Tasnim |
-| 385 | Anika Aktar |
-| 395 | Nourin Mahmudha Dina |
-| 399 | Busrana Alme |
-| 2133 | Sayma Tasnim Mitu |
+| 362 | Nazmus Sakib (NS) |
+| 384 | Anika Tasnim (AT) |
+| 385 | Anika Aktar (AA) |
+| 395 | Nourin Mahmudha Dina (ND) |
+| 399 | Busrana Alme (BA) |
+| 2133 | Sayma Tasnim Mitu (ST) |
 
 ---
 
