@@ -1,21 +1,25 @@
 ## 🚍 TransitHub JU
 
-### Project
-- [[Home]]
+- **Home**
 
-### Design & Architecture
-- [[Architecural Pattern]]
-- [[Project FLow Diagram]]
-- [[Data Flow Diagram]]
+- **SRS**
+  - [Introduction](SRS-‐-Software-Requirement-Specifications#1-introduction)
+  - [Overall Description](SRS-‐-Software-Requirement-Specifications#2-overall-description)
+  - [Functional Requirements](SRS-‐-Software-Requirement-Specifications#4-functional-requirements)
+  - [Non-Functional Requirements](SRS-‐-Software-Requirement-Specifications#5-non-functional-requirements)
 
-### Documentation
-- [[SRS ‐ Software Requirement Specifications]]
-- [[Coding Standard]]
-- [[Documentation Tool JSDocs]]
-- [[Documentation Tool ‐ Swagger]]
+- **Design**
+  - [[Architecural Pattern]]
+  - [[Data Flow Diagram]]
+  - [[Project FLow Diagram]]
 
-### Development
-- [[Sprint 1]]
+- **Documentation**
+  - [[Coding Standard]]
+  - [[Documentation Tool JSDocs]]
+  - [[Documentation Tool ‐ Swagger]]
 
-### Testing
-- [[Testing Tools]]
+- **Development**
+  - [[Sprint 1]]
+
+- **Testing**
+  - [[Testing Tools]]
