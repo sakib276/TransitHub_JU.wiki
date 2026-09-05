@@ -1,6 +1,7 @@
 ## 🚍 TransitHub JU
 
-- **Home**
+### Project
+- [[Home]]
 
 - **SRS**
   - [Introduction](SRS-‐-Software-Requirement-Specifications#1-introduction)
