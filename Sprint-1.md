@@ -170,7 +170,20 @@
 
 ## ST
 
-> *Daily meeting summary to be added.*
+**What I did**
+
+- Selected the **Manage Vehicles & Drivers** feature (FR-11).
+- Reviewed FR-11 in the SRS: FR-11.1 (Passenger – view assigned driver), FR-11.2 (Driver – view assigned vehicle), and FR-11.3 (Administrator – manage vehicle and driver profiles).
+- Created a dedicated Git branch (`feature/drivers-and-vehicles`) for feature development.
+
+**Problems faced**
+
+- The SRS asks to show the vehicle **color** and describes Rickshaw/Cart vehicles, but the database schema has no color column and only allows **Bus/Shuttle** as vehicle types.
+
+**What I will do**
+
+- Start with **FR-11.1**: build the Assigned Driver page using mock data, with loading, error, and retry states.
+- Write unit tests with **Vitest**.
 
 ---
 # Scrum Daily Meeting 2
