@@ -295,6 +295,27 @@
 
 ---
 
+## ST
+
+**What I did**
+
+- Set up the React (Vite) frontend project (`package.json`, Vite and Vitest configuration) so the frontend skeleton could run and be tested.
+- Implemented **FR-11.1 – View Assigned Driver** for passengers: the Assigned Driver page, the driver card (name, photo, vehicle type, plate number), a custom hook, and a mock service.
+- Added loading, error, and **retry** states as required by FR-11.1.
+- Wrote unit tests with **Vitest** for the driver card and the service.
+
+**Problems faced**
+
+- The frontend skeleton had no Vite project setup, so it could not run or be tested at first.
+- There was no backend yet, so the service used mock data with a simulated delay and occasional network failure to test the loading and retry states.
+
+**What I will do**
+
+- Align the feature with the team's shared frontend structure and UI style.
+- Keep the feature consistent with the team's database schema.
+
+---
+
 ## SM
 
 > *Scrum 2 summary to be added.*
@@ -403,6 +424,28 @@
 - Connect the notification feature to the MySQL database.
 - Implement REST APIs for retrieving and managing notifications.
 - Integrate the backend with the frontend and test the complete workflow.
+
+---
+
+## ST
+
+**What I did**
+
+- Merged the `feature/ride-request` branch to follow the team's shared frontend structure.
+- Restyled the Assigned Driver page to match the team's UI layout (header, sidebar, and card style).
+- Removed my separate `schema.sql` and `seed.sql` files so the team's database file stays the single source of truth.
+- Made the unit tests faster by using fake timers instead of waiting for the mock delay.
+
+**Problems faced**
+
+- The tests were slow because the mock service waited for a real delay before responding.
+- Merging the ride request branch changed the shared project structure, so my feature had to be adjusted to it.
+
+**What I will do**
+
+- Build the backend for FR-11.1 with **Express** and **MySQL**, following the team's database schema.
+- Replace the mock data with a real API call and connect it to the login feature so each passenger sees their own assigned driver.
+- Continue with **FR-11.2** (Driver – view assigned vehicle) and **FR-11.3** (Administrator – manage vehicles and drivers).
 
 ---
 
