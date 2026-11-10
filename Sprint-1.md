@@ -295,7 +295,7 @@
 
 ---
 
-## ST
+## SM
 
 **What I did**
 
@@ -313,12 +313,6 @@
 
 - Align the feature with the team's shared frontend structure and UI style.
 - Keep the feature consistent with the team's database schema.
-
----
-
-## SM
-
-> *Scrum 2 summary to be added.*
 
 # Scrum Daily Meeting 3
 
@@ -427,7 +421,7 @@
 
 ---
 
-## ST
+## SM
 
 **What I did**
 
@@ -449,9 +443,6 @@
 
 ---
 
-## SM
-
-> *Scrum 3 summary to be added.*
 # Sprint Progress
 
 | Task | Status |
